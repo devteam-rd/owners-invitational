@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #f2e9df;
+  --color-paper: #fbf7f2;
+  --color-ink: #121d18;
+  --color-forest: #16221c;
+  --color-teal: #059087;
+  --color-teal-ink: #046158;
+  --color-gold: #c4a574;
+  --color-muted: #4e5a53;
+  --color-line: #d9cec0;
+}
+
+@theme inline {
+  --font-sans: var(--font-source), "Source Sans 3", "Segoe UI", sans-serif;
+  --font-display: var(--font-bodoni), "Bodoni Moda", Didot, "Times New Roman", serif;
+}
+
+html {
+  background: var(--color-cream);
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+::selection {
+  background: #046158;
+  color: #f2e9df;
+}
+
+:focus-visible {
+  outline: 2px solid #046158;
+  outline-offset: 3px;
+}
